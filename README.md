@@ -1,2 +1,0 @@
-# MentorX
-Adaptive Testing Assistant
