@@ -13,8 +13,7 @@ Features:
 - Improvements: retries, backoff, deterministic behavior, robust parsing,
   cross-encoder ranking for distractors, better prompts, light caching.
 
-Usage:
-    export GEMINI_API_KEY="..."
+  
     python gemini_pdf.py --input sample.pdf --out quiz.json --max_questions 20
 """
 
