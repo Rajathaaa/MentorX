@@ -1,0 +1,107 @@
+{
+  "source": "https://en.wikipedia.org/wiki/Machine_learning",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "What is Machine Learning?",
+      "choices": {
+        "A": "machine learning field",
+        "B": "machine learning ml",
+        "C": "machine learning concerned",
+        "D": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalise to unseen data, and thus perform tasks without explicit instructions."
+      },
+      "answer_letter": "D",
+      "answer_text": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalise to unseen data, and thus perform tasks without explicit instructions.",
+      "explanation": "The answer is correct because it accurately defines Machine Learning as a subfield of Artificial Intelligence that focuses on statistical algorithms learning from data to perform tasks without explicit programming.",
+      "source_chunk_index": 0,
+      "source_excerpt": "Machine learning - Wikipedia Jump to content From Wikipedia, the free encyclopedia Study of algorithms that improve automatically through experience For the journal, see Machine Learning (journal) . \"Statistical learning\" redirects here. For statistical learning in linguistics, see Statistical learning in language acquisition . Part of a series on Machine learning and data mining Paradigms Supervised learning Unsupervised learning Semi-supervised learning Self-supervised learning Reinforcement learning Meta-learning Online learning Batch learning Curriculum learning Rule-based learning Neuro-symbolic AI Neuromorphic engineering Quantum machine learning Problems Classification Generative modeling Regression Clustering Dimensionality reduction Density estimation Anomaly detection Data cleani"
+    },
+    {
+      "type": "short",
+      "question": "What is the primary goal of machine learning according to Arthur Samuel's definition?",
+      "answer": "To improve performance on tasks through experience.",
+      "explanation": "Q: What is the primary goal of machine learning according to Arthur Samuel's definition?\nAnswer: To improve performance on tasks through experience.\nExplanation: Tom M. Mitchell's formal definition expands on Samuel's by specifying \"experience E\" for \"tasks T\" measured by \"performance P\".",
+      "source_chunk_index": 0,
+      "source_excerpt": "Machine learning - Wikipedia Jump to content From Wikipedia, the free encyclopedia Study of algorithms that improve automatically through experience For the journal, see Machine Learning (journal) . \"Statistical learning\" redirects here. For statistical learning in linguistics, see Statistical learning in language acquisition . Part of a series on Machine learning and data mining Paradigms Supervised learning Unsupervised learning Semi-supervised learning Self-supervised learning Reinforcement learning Meta-learning Online learning Batch learning Curriculum learning Rule-based learning Neuro-symbolic AI Neuromorphic engineering Quantum machine learning Problems Classification Generative modeling Regression Clustering Dimensionality reduction Density estimation Anomaly detection Data cleani"
+    },
+    {
+      "type": "fillblank",
+      "question": "Fill-in-the-blank: The term machine learning was coined in 1959 by ______.\nAnswer: Arthur Samuel\nExplanation: This is explicitly stated in the \"History\" section of the provided text.",
+      "answer": "Arthur Samuel",
+      "explanation": "Fill-in-the-blank: The term machine learning was coined in 1959 by ______.\nAnswer: Arthur Samuel\nExplanation: This is explicitly stated in the \"History\" section of the provided text.",
+      "source_chunk_index": 0,
+      "source_excerpt": "Machine learning - Wikipedia Jump to content From Wikipedia, the free encyclopedia Study of algorithms that improve automatically through experience For the journal, see Machine Learning (journal) . \"Statistical learning\" redirects here. For statistical learning in linguistics, see Statistical learning in language acquisition . Part of a series on Machine learning and data mining Paradigms Supervised learning Unsupervised learning Semi-supervised learning Self-supervised learning Reinforcement learning Meta-learning Online learning Batch learning Curriculum learning Rule-based learning Neuro-symbolic AI Neuromorphic engineering Quantum machine learning Problems Classification Generative modeling Regression Clustering Dimensionality reduction Density estimation Anomaly detection Data cleani"
+    },
+    {
+      "type": "tf",
+      "question": "Statement: Machine learning is a field of study that is a subset of artificial intelligence.\nAnswer: True\nExplanation: The context explicitly states that \"Deep learning is a subset of machine learning, which is itself a subset of artificial intelligence.\"",
+      "answer": "True",
+      "explanation": "Statement: Machine learning is a field of study that is a subset of artificial intelligence.\nAnswer: True\nExplanation: The context explicitly states that \"Deep learning is a subset of machine learning, which is itself a subset of artificial intelligence.\"",
+      "source_chunk_index": 0,
+      "source_excerpt": "Machine learning - Wikipedia Jump to content From Wikipedia, the free encyclopedia Study of algorithms that improve automatically through experience For the journal, see Machine Learning (journal) . \"Statistical learning\" redirects here. For statistical learning in linguistics, see Statistical learning in language acquisition . Part of a series on Machine learning and data mining Paradigms Supervised learning Unsupervised learning Semi-supervised learning Self-supervised learning Reinforcement learning Meta-learning Online learning Batch learning Curriculum learning Rule-based learning Neuro-symbolic AI Neuromorphic engineering Quantum machine learning Problems Classification Generative modeling Regression Clustering Dimensionality reduction Density estimation Anomaly detection Data cleani"
+    },
+    {
+      "type": "mcq",
+      "question": "Who coined the term \"machine learning\" and in what year?",
+      "choices": {
+        "A": "learning machine",
+        "B": "machine learning 1960s",
+        "C": "studied machine learning",
+        "D": "Arthur Samuel in 1959."
+      },
+      "answer_letter": "D",
+      "answer_text": "Arthur Samuel in 1959.",
+      "explanation": "Arthur Samuel coined the term \"machine learning\" in 1959, as stated directly in the provided text.",
+      "source_chunk_index": 1,
+      "source_excerpt": "( ML ) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalise to unseen data, and thus perform tasks without explicit instructions . [ 1 ] Within a subdiscipline in machine learning, advances in the field of deep learning have allowed neural networks , a class of statistical algorithms, to surpass many previous machine learning approaches in performance. [ 2 ] ML finds application in many fields, including natural language processing , computer vision , speech recognition , email filtering , agriculture , and medicine . The application of ML to business problems is known as predictive analytics . Statistics and mathematical optimisation (mathematical programming) methods comprise the foundati"
+    },
+    {
+      "type": "short",
+      "question": "Who coined the term \"machine learning\" and when?",
+      "answer": "Arthur Samuel in 1959.",
+      "explanation": "Q: Who coined the term \"machine learning\" and when?\nAnswer: Arthur Samuel in 1959.\nExplanation: The term machine learning was coined by Arthur Samuel in 1959.",
+      "source_chunk_index": 1,
+      "source_excerpt": "( ML ) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalise to unseen data, and thus perform tasks without explicit instructions . [ 1 ] Within a subdiscipline in machine learning, advances in the field of deep learning have allowed neural networks , a class of statistical algorithms, to surpass many previous machine learning approaches in performance. [ 2 ] ML finds application in many fields, including natural language processing , computer vision , speech recognition , email filtering , agriculture , and medicine . The application of ML to business problems is known as predictive analytics . Statistics and mathematical optimisation (mathematical programming) methods comprise the foundati"
+    },
+    {
+      "type": "fillblank",
+      "question": "Fill-in-the-blank: The term machine learning was coined in 1959 by Arthur _____.\nAnswer: Samuel\nExplanation: The CONTEXT explicitly states that Arthur Samuel coined the term \"machine learning\".",
+      "answer": "Samuel",
+      "explanation": "Fill-in-the-blank: The term machine learning was coined in 1959 by Arthur _____.\nAnswer: Samuel\nExplanation: The CONTEXT explicitly states that Arthur Samuel coined the term \"machine learning\".",
+      "source_chunk_index": 1,
+      "source_excerpt": "( ML ) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalise to unseen data, and thus perform tasks without explicit instructions . [ 1 ] Within a subdiscipline in machine learning, advances in the field of deep learning have allowed neural networks , a class of statistical algorithms, to surpass many previous machine learning approaches in performance. [ 2 ] ML finds application in many fields, including natural language processing , computer vision , speech recognition , email filtering , agriculture , and medicine . The application of ML to business problems is known as predictive analytics . Statistics and mathematical optimisation (mathematical programming) methods comprise the foundati"
+    },
+    {
+      "type": "tf",
+      "question": "Statement: Arthur Samuel, who coined the term \"machine learning,\" also invented the earliest machine learning program in the 1950s.\n\nAnswer: False\n\nExplanation: Arthur Samuel coined the term \"machine learning,\" but the earliest machine learning program was introduced in the 1950s by him, calculating winning chances in checkers.",
+      "answer": "False",
+      "explanation": "Statement: Arthur Samuel, who coined the term \"machine learning,\" also invented the earliest machine learning program in the 1950s.\n\nAnswer: False\n\nExplanation: Arthur Samuel coined the term \"machine learning,\" but the earliest machine learning program was introduced in the 1950s by him, calculating winning chances in checkers.",
+      "source_chunk_index": 1,
+      "source_excerpt": "( ML ) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalise to unseen data, and thus perform tasks without explicit instructions . [ 1 ] Within a subdiscipline in machine learning, advances in the field of deep learning have allowed neural networks , a class of statistical algorithms, to surpass many previous machine learning approaches in performance. [ 2 ] ML finds application in many fields, including natural language processing , computer vision , speech recognition , email filtering , agriculture , and medicine . The application of ML to business problems is known as predictive analytics . Statistics and mathematical optimisation (mathematical programming) methods comprise the foundati"
+    },
+    {
+      "type": "mcq",
+      "question": "Who coined the term \"machine learning\" in 1959?",
+      "choices": {
+        "A": "ai machine",
+        "B": "ai",
+        "C": "studied machine learning",
+        "D": "Arthur Samuel"
+      },
+      "answer_letter": "D",
+      "answer_text": "Arthur Samuel",
+      "explanation": "Arthur Samuel is the correct answer because the text explicitly states that he coined the term \"machine learning\" in 1959.",
+      "source_chunk_index": 2,
+      "source_excerpt": "learning during the 1960s was Nils Nilsson 's book on Learning Machines, dealing mostly with machine learning for pattern classification. [ 13 ] Interest related to pattern recognition continued into the 1970s, as described by Duda and Hart in 1973. [ 14 ] In 1981, a report was given on using teaching strategies so that an artificial neural network learns to recognise 40 characters (26 letters, 10 digits, and 4 special symbols) from a computer terminal. [ 15 ] Tom M. Mitchell provided a widely quoted, more formal definition of the algorithms studied in the machine learning field: \"A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P if its performance at tasks in T , as measured by P , improves with experience E .\" [ 16 ] Thi"
+    },
+    {
+      "type": "short",
+      "question": "What are the three main types of modern Machine Learning algorithms?",
+      "answer": "Supervised, Unsupervised, and Reinforcement Learning.",
+      "explanation": "Q: What are the three main types of modern Machine Learning algorithms?\nAnswer: Supervised, Unsupervised, and Reinforcement Learning.\nExplanation: These are the primary categories for organizing and understanding current ML algorithms.",
+      "source_chunk_index": 2,
+      "source_excerpt": "learning during the 1960s was Nils Nilsson 's book on Learning Machines, dealing mostly with machine learning for pattern classification. [ 13 ] Interest related to pattern recognition continued into the 1970s, as described by Duda and Hart in 1973. [ 14 ] In 1981, a report was given on using teaching strategies so that an artificial neural network learns to recognise 40 characters (26 letters, 10 digits, and 4 special symbols) from a computer terminal. [ 15 ] Tom M. Mitchell provided a widely quoted, more formal definition of the algorithms studied in the machine learning field: \"A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P if its performance at tasks in T , as measured by P , improves with experience E .\" [ 16 ] Thi"
+    }
+  ],
+  "summary": "*   Machine learning (ML) enables AI to learn from data and perform tasks without explicit instructions.\n*   Deep learning, a subset of ML, uses neural networks to achieve high performance on various tasks.\n*   ML finds applications in diverse fields like NLP, computer vision, speech recognition, and medicine.\n*   The field evolved from early AI research, focusing on statistical methods and practical problem-solving."
+}
